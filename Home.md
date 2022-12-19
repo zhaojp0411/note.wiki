@@ -3,3 +3,4 @@
       liteflow 
     2、
       Jenkins+Docker+SpringCloud微服务持续集成
+    3、specFlow 自动化验证
